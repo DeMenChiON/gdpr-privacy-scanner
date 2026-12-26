@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE and macOS
+.DS_Store
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Backups and test results
+backups/
+test_outputs/
+*_results.json
+*_report.json
+results.json
+*.log
